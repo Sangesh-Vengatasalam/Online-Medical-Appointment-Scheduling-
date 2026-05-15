@@ -32,7 +32,7 @@ const Navbar = () => {
         <div className="flex justify-between h-16">
           <div className="flex items-center">
             <Link to="/" className="flex-shrink-0 flex items-center">
-              <span className="text-xl font-bold">🏥 Online Medical Consultation</span>
+              <span className="text-xl font-bold">🏥 Online Appointment Scheduling System</span>
             </Link>
           </div>
 
